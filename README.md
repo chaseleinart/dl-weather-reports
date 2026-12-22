@@ -4,6 +4,8 @@ A historical archive for exploring David Lynch’s daily weather reports and the
 
 ## Project documents
 
+- [Project proposal](docs/proposal.md)
+- [Implementation roadmap](PLAN.md)
 - [Agent instructions](AGENTS.md)
 - [Current status](STATUS.md)
 
