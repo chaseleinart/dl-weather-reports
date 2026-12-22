@@ -1,0 +1,46 @@
+:root {
+  color-scheme: light;
+  --paper: #f9f6ed;
+  --ink: #1b2926;
+  --muted: #4f625a;
+  --line: #c8d2c7;
+  --panel: #ecf0e5;
+  --accent: #24584c;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font: 1rem/1.65 system-ui, sans-serif;
+}
+
+a { color: var(--accent); text-underline-offset: 0.2em; }
+a:hover { text-decoration-thickness: 0.13em; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+p { margin: 0.4rem 0 0.9rem; }
+h1, h2 { font-family: Georgia, serif; line-height: 1.12; }
+h1 { margin: 0 0 0.6em; font-size: clamp(2.4rem, 6vw, 4.2rem); font-weight: 400; }
+h2 { margin: 0 0 0.5rem; font-size: clamp(1.3rem, 3vw, 1.7rem); font-weight: 400; }
+
+.frame { width: min(64rem, calc(100% - 2.5rem)); margin-inline: auto; }
+main.frame { padding-bottom: 4rem; }
+.site-header { border-bottom: 1px solid var(--line); }
+.site-header nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 1.5rem; padding-block: 1rem; }
+.page-heading { margin-block: clamp(2.5rem, 8vw, 5.5rem) 2rem; }
+.page-heading p, details, .archive-list span { color: var(--muted); }
+.archive-list { list-style: none; padding: 0; }
+.archive-list li { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; padding: 0.8rem 0; border-bottom: 1px solid var(--line); }
+.weather-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1rem; }
+.panel { padding: clamp(1rem, 4vw, 2rem); background: var(--panel); border: 1px solid var(--line); }
+.panel p:last-child { margin-bottom: 0; }
+.reading { font-size: clamp(1.9rem, 5vw, 3rem); line-height: 1.25; font-variant-numeric: tabular-nums; }
+.report { padding-bottom: 2rem; }
+.report > section { margin-top: 2rem; }
+.review-form { display: grid; gap: 1rem; max-width: 38rem; }
+.review-form label { display: grid; gap: 0.3rem; font-weight: 600; }
+input, textarea, select, button { color: inherit; font: inherit; padding: 0.45rem 0.6rem; border: 1px solid var(--line); border-radius: 0.2rem; }
+textarea { min-height: 5rem; resize: vertical; }
+button { width: fit-content; background: var(--accent); color: white; border-color: var(--accent); cursor: pointer; }

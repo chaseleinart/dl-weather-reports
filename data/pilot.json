@@ -1,0 +1,257 @@
+{
+  "sources": [
+    {
+      "id": "recovered:4067ed3f5efcdbfcc55b297e70a5e8fd2c4d6a8a4ded4926fe2a43569eb32c66",
+      "kind": "recovered",
+      "title": "dum_ep2_56.mov",
+      "checksum": "4067ed3f5efcdbfcc55b297e70a5e8fd2c4d6a8a4ded4926fe2a43569eb32c66",
+      "disposition": "ambiguous",
+      "notes": "Filename does not identify a dated weather report. Stream inspection yielded no ordinary audio or video stream.",
+      "mediaHandling": "Local preservation copy. Public playback and cloud storage are pending clearance."
+    },
+    {
+      "id": "recovered:41b6ed6510a1120e8eb5e8754e763a14acae413bf679398fcfb50620f784f406",
+      "kind": "recovered",
+      "title": "lunch_lynch_300.mov",
+      "checksum": "41b6ed6510a1120e8eb5e8754e763a14acae413bf679398fcfb50620f784f406",
+      "disposition": "ambiguous",
+      "notes": "Filename does not identify a dated weather report. Stream inspection yielded no ordinary audio or video stream.",
+      "mediaHandling": "Local preservation copy. Public playback and cloud storage are pending clearance."
+    },
+    {
+      "id": "recovered:d20fe32315bb715a4430bc0b688fa0083bfd035a053a866c1a7c0c604e4bd58d",
+      "kind": "recovered",
+      "title": "lynch_weather_2006_04_03.mov",
+      "checksum": "d20fe32315bb715a4430bc0b688fa0083bfd035a053a866c1a7c0c604e4bd58d",
+      "disposition": "candidate",
+      "notes": "Filename date was corroborated by the spoken opening. Original capture URL still unknown.",
+      "mediaHandling": "Local preservation copy. Public playback and cloud storage are pending clearance.",
+      "candidateDate": "2006-04-03"
+    },
+    {
+      "id": "recovered:7c4fd10adf32564af4814c6c84f91034268367709ea032e0d53fd902dff2eb3d",
+      "kind": "recovered",
+      "title": "lynch_weather_2006_04_06.mov",
+      "checksum": "7c4fd10adf32564af4814c6c84f91034268367709ea032e0d53fd902dff2eb3d",
+      "disposition": "candidate",
+      "notes": "Filename date and decodable audio/video streams are inventory evidence.",
+      "mediaHandling": "Local preservation copy. Public playback and cloud storage are pending clearance.",
+      "candidateDate": "2006-04-06"
+    },
+    {
+      "id": "recovered:dd9d8435ed5f14c2296eb46985e3ddc321e7c400770facde0870746c58f61078",
+      "kind": "recovered",
+      "title": "lynch_weather_2006_04_07.mov",
+      "checksum": "dd9d8435ed5f14c2296eb46985e3ddc321e7c400770facde0870746c58f61078",
+      "disposition": "candidate",
+      "notes": "Filename date and decodable audio/video streams are inventory evidence.",
+      "mediaHandling": "Local preservation copy. Public playback and cloud storage are pending clearance.",
+      "candidateDate": "2006-04-07"
+    },
+    {
+      "id": "recovered:096e4b47a0ec46414c7ac8d50afbc8b915474cd75c881011c527cc02203002dd",
+      "kind": "recovered",
+      "title": "lynch_weather_2006_04_19.mov",
+      "checksum": "096e4b47a0ec46414c7ac8d50afbc8b915474cd75c881011c527cc02203002dd",
+      "disposition": "candidate",
+      "notes": "Filename date and decodable audio/video streams are inventory evidence.",
+      "mediaHandling": "Local preservation copy. Public playback and cloud storage are pending clearance.",
+      "candidateDate": "2006-04-19"
+    },
+    {
+      "id": "recovered:9e1744c2570529399326ebae5382a5b9e80c87b7e9182fcdf82ee0f13f1af554",
+      "kind": "recovered",
+      "title": "lynch_weather_2006_06_13.mov",
+      "checksum": "9e1744c2570529399326ebae5382a5b9e80c87b7e9182fcdf82ee0f13f1af554",
+      "disposition": "candidate",
+      "notes": "Filename date and decodable audio/video streams are inventory evidence.",
+      "mediaHandling": "Local preservation copy. Public playback and cloud storage are pending clearance.",
+      "candidateDate": "2006-06-13"
+    },
+    {
+      "id": "recovered:ff049cbdbdbd6363c08d8b5d6a25833a66b3908fa16465b2224c294cefc93768",
+      "kind": "recovered",
+      "title": "lynch_weather_2006_09_01_will_be_back.mov",
+      "checksum": "ff049cbdbdbd6363c08d8b5d6a25833a66b3908fa16465b2224c294cefc93768",
+      "disposition": "interlude",
+      "notes": "Title card at 00:03 says the daily report will be back. Date is from the filename.",
+      "mediaHandling": "Local preservation copy. Public playback and cloud storage are pending clearance.",
+      "candidateDate": "2006-09-01"
+    },
+    {
+      "id": "recovered:3f7ddcf91d2953f9eb6871aac66af97bcdf1a256dbd0df67bddfa18d33c019a1",
+      "kind": "recovered",
+      "title": "lynch_weather_2006_10_11_will_be_back.mov",
+      "checksum": "3f7ddcf91d2953f9eb6871aac66af97bcdf1a256dbd0df67bddfa18d33c019a1",
+      "disposition": "candidate",
+      "notes": "Filename suggests an interlude. Its nominal date comes from the filename.",
+      "mediaHandling": "Local preservation copy. Public playback and cloud storage are pending clearance.",
+      "candidateDate": "2006-10-11"
+    },
+    {
+      "id": "recovered:dc0f34bfe2f64f3dbce938fdc9077c5f9651c1b7c65aa8327f99bd59b1acd74c",
+      "kind": "recovered",
+      "title": "lynch_weather_2006_12_16_will_be_back.mov",
+      "checksum": "dc0f34bfe2f64f3dbce938fdc9077c5f9651c1b7c65aa8327f99bd59b1acd74c",
+      "disposition": "candidate",
+      "notes": "Filename suggests an interlude. Its nominal date comes from the filename.",
+      "mediaHandling": "Local preservation copy. Public playback and cloud storage are pending clearance.",
+      "candidateDate": "2006-12-16"
+    },
+    {
+      "id": "recovered:0be68946f1f11e5adde82e88f050ab9fd29b3f8e8ea37be429366c2c0de42157",
+      "kind": "recovered",
+      "title": "lynch_weather_2007_02_03_will_be_back.mov",
+      "checksum": "0be68946f1f11e5adde82e88f050ab9fd29b3f8e8ea37be429366c2c0de42157",
+      "disposition": "candidate",
+      "notes": "Filename suggests an interlude. Its nominal date comes from the filename.",
+      "mediaHandling": "Local preservation copy. Public playback and cloud storage are pending clearance.",
+      "candidateDate": "2007-02-03"
+    },
+    {
+      "id": "recovered:3eebb0597b0ae18eca8f3425607d2e46aae717e471fa5b28439ff4209883c6df",
+      "kind": "recovered",
+      "title": "lynch_weather_2007_06_26.mov",
+      "checksum": "3eebb0597b0ae18eca8f3425607d2e46aae717e471fa5b28439ff4209883c6df",
+      "disposition": "candidate",
+      "notes": "Filename date and decodable audio/video streams are inventory evidence.",
+      "mediaHandling": "Local preservation copy. Public playback and cloud storage are pending clearance.",
+      "candidateDate": "2007-06-26"
+    },
+    {
+      "id": "recovered:a43bbfdc4747bf2c3c545c620a16bc3afb77c57c11ca3b3a7d47eb8d9cc7f9b3",
+      "kind": "recovered",
+      "title": "lynch_weather_2009-07-13.mov",
+      "checksum": "a43bbfdc4747bf2c3c545c620a16bc3afb77c57c11ca3b3a7d47eb8d9cc7f9b3",
+      "disposition": "candidate",
+      "notes": "Filename date and decodable audio/video streams are inventory evidence.",
+      "mediaHandling": "Local preservation copy. Public playback and cloud storage are pending clearance.",
+      "candidateDate": "2009-07-13"
+    },
+    {
+      "id": "recovered:0c417cecd5d26a3bc5579e196bda300a126b730853da4e145ec14a79cef42781",
+      "kind": "recovered",
+      "title": "lynch_weather_2009-10-02.mov",
+      "checksum": "0c417cecd5d26a3bc5579e196bda300a126b730853da4e145ec14a79cef42781",
+      "disposition": "candidate",
+      "notes": "Filename date and decodable audio/video streams are inventory evidence.",
+      "mediaHandling": "Local preservation copy. Public playback and cloud storage are pending clearance.",
+      "candidateDate": "2009-10-02"
+    },
+    {
+      "id": "recovered:158dc83e2d8e88963864f11294e2ad144ac6496af959424a4b83a590c1775d4c",
+      "kind": "recovered",
+      "title": "lynch_weather_2010-05-21.mov",
+      "checksum": "158dc83e2d8e88963864f11294e2ad144ac6496af959424a4b83a590c1775d4c",
+      "disposition": "candidate",
+      "notes": "Filename date and decodable audio/video streams are inventory evidence.",
+      "mediaHandling": "Local preservation copy. Public playback and cloud storage are pending clearance.",
+      "candidateDate": "2010-05-21"
+    },
+    {
+      "id": "youtube:krIj6eLF4mU",
+      "kind": "youtube",
+      "title": "David Lynch Theater weather report · 2020-05-11",
+      "sourceUrl": "https://www.youtube.com/watch?v=krIj6eLF4mU",
+      "uploadDate": "2020-05-11",
+      "candidateDate": "2020-05-11",
+      "disposition": "candidate",
+      "mediaHandling": "Official YouTube source link. Notes from public evidence.",
+      "notes": "Official channel title and upload date corroborate the candidate date."
+    },
+    {
+      "id": "youtube:WkrIybnnb24",
+      "kind": "youtube",
+      "title": "David Lynch Theater weather report · 2020-05-12",
+      "sourceUrl": "https://www.youtube.com/watch?v=WkrIybnnb24",
+      "uploadDate": "2020-05-12",
+      "candidateDate": "2020-05-12",
+      "disposition": "candidate",
+      "mediaHandling": "Official YouTube source link. Notes from public evidence.",
+      "notes": "Official channel title and upload date corroborate the candidate date."
+    },
+    {
+      "id": "youtube:7DT_N-jtB24",
+      "kind": "youtube",
+      "title": "David Lynch Theater weather report · 2020-05-13",
+      "sourceUrl": "https://www.youtube.com/watch?v=7DT_N-jtB24",
+      "uploadDate": "2020-05-13",
+      "candidateDate": "2020-05-13",
+      "disposition": "candidate",
+      "mediaHandling": "Official YouTube source link. Notes from public evidence.",
+      "notes": "Official channel title and upload date corroborate the candidate date."
+    },
+    {
+      "id": "youtube:wX9JAKN32KM",
+      "kind": "youtube",
+      "title": "David Lynch Theater weather report · 2020-05-15",
+      "sourceUrl": "https://www.youtube.com/watch?v=wX9JAKN32KM",
+      "uploadDate": "2020-05-15",
+      "candidateDate": "2020-05-15",
+      "disposition": "candidate",
+      "mediaHandling": "Official YouTube source link. Notes from public evidence.",
+      "notes": "Official channel title and upload date corroborate the candidate date."
+    },
+    {
+      "id": "youtube:Vq4AfNw0-I8",
+      "kind": "youtube",
+      "title": "David Lynch Theater weather report · 2020-05-17",
+      "sourceUrl": "https://www.youtube.com/watch?v=Vq4AfNw0-I8",
+      "uploadDate": "2020-05-17",
+      "candidateDate": "2020-05-17",
+      "disposition": "candidate",
+      "mediaHandling": "Official YouTube source link. Notes from public evidence.",
+      "notes": "Official channel title and upload date corroborate the candidate date."
+    },
+    {
+      "id": "youtube:1wZE9FMK3aA",
+      "kind": "youtube",
+      "title": "David Lynch Theater weather report · 2020-05-18",
+      "sourceUrl": "https://www.youtube.com/watch?v=1wZE9FMK3aA",
+      "uploadDate": "2020-05-18",
+      "candidateDate": "2020-05-18",
+      "disposition": "candidate",
+      "mediaHandling": "Official YouTube source link. Notes from public evidence.",
+      "notes": "Official channel title and upload date corroborate the candidate date."
+    },
+    {
+      "id": "youtube:l21GFyOO8Ug",
+      "kind": "youtube",
+      "title": "David Lynch Theater weather report · 2022-12-16",
+      "sourceUrl": "https://www.youtube.com/watch?v=l21GFyOO8Ug",
+      "uploadDate": "2022-12-16",
+      "candidateDate": "2022-12-16",
+      "disposition": "candidate",
+      "mediaHandling": "Official YouTube source link. Notes from public evidence.",
+      "notes": "Official channel title and upload date corroborate the candidate date."
+    }
+  ],
+  "drafts": [
+    {
+      "sourceId": "recovered:d20fe32315bb715a4430bc0b688fa0083bfd035a053a866c1a7c0c604e4bd58d",
+      "importKey": "pilot-2006-04-03-v1",
+      "report": {
+        "reportDate": "2006-04-03",
+        "conditions": "Overcast and very still in Los Angeles.",
+        "temperatureF": 58,
+        "temperatureKind": "current",
+        "summary": "Lynch says the blog page hasn’t been set up yet and that he’ll give an update when it’s ready.",
+        "evidence": "Recovered QuickTime, 00:00–00:20 for the stated date and weather, and 00:20–00:29 for the blog update. Reviewed from a local speech-to-text pass.",
+        "evidenceUrl": null
+      }
+    },
+    {
+      "sourceId": "youtube:krIj6eLF4mU",
+      "importKey": "pilot-2020-05-11-v1",
+      "report": {
+        "reportDate": "2020-05-11",
+        "conditions": "Clouds and morning fog in Los Angeles. Lynch expected the fog to clear soon, followed by sunshine and around 70 °F.",
+        "temperatureF": 64,
+        "temperatureKind": "current",
+        "summary": "A short weather-only dispatch marking the series’ return during the pandemic.",
+        "evidence": "Official channel upload title and the contemporaneous HERO account corroborate the date and the distinction between the morning reading and the outlook.",
+        "evidenceUrl": "https://hero-magazine.com/article/171626/david-lynch-gives-a-weather-report-from-la"
+      }
+    }
+  ]
+}

@@ -14,3 +14,4 @@ data/private/
 *.wav
 *.mp3
 *.m4a
+next-env.d.ts

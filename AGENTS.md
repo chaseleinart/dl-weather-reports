@@ -8,6 +8,7 @@ Read [README.md](README.md) and [STATUS.md](STATUS.md) before making changes. Us
 - Keep one source of truth for each decision. Record durable changes to architecture or data semantics in the proposal or a linked decision record. Update `STATUS.md` at milestone boundaries with verification, blockers and the next concrete action.
 - Describe design references by their interaction or engineering patterns. Keep names, URLs and checkout paths of unaffiliated reference projects in private chat context.
 - Prefer a reproducible local path with seeded data and mocked service calls. Document setup and validation commands in the README once they exist. Keep shared types and validation schemas at the boundary between the app and workflows.
+- Check the installed Next.js guides in `node_modules/next/dist/docs/` when changing App Router behavior.
 
 ## Archive invariants
 
