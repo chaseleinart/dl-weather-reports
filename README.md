@@ -6,6 +6,7 @@ A historical archive for exploring David Lynch’s daily weather reports and the
 
 - [Project proposal](docs/proposal.md)
 - [Implementation roadmap](PLAN.md)
+- [DigitalOcean deployment runbook](docs/digitalocean.md)
 - [Agent instructions](AGENTS.md)
 - [Current status](STATUS.md)
 
