@@ -1,0 +1,16 @@
+node_modules/
+.next/
+coverage/
+*.tsbuildinfo
+.env*
+!.env.example
+data/local/
+data/private/
+*.mov
+*.mp4
+*.m4v
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.m4a
